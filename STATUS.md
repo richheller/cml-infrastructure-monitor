@@ -10,7 +10,7 @@ Probe: `LENOVO1`
 
 _Local checks run every 15 minutes; this is the last published sample, not a live stream._
 
-_Last published update (Pacific): 2026-12-06 02:51 PM PST_
+_Last published update (Pacific): 2026-12-06 11:36 PM PST_
 
 ## Infrastructure Health
 
@@ -22,11 +22,11 @@ _Last published update (Pacific): 2026-12-06 02:51 PM PST_
 
 ## Aggregate Lab Statistics
 
-- Total labs: 180
-- Running labs: 2
-- Stopped labs: 178
+- Total labs: 181
+- Running labs: 1
+- Stopped labs: 180
 - Partial labs: 0
-- Total nodes: 972
+- Total nodes: 990
 
 _Checked locally every 15 minutes. Published only when infrastructure status or aggregate lab statistics change._
 
