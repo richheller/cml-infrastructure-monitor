@@ -5,7 +5,7 @@
 <rect x="15" y="113" width="1890" height="1094" rx="12" fill="url(#grid)"/>
 <text x="32" y="47" font-family="Arial,Segoe UI,sans-serif" font-size="29" font-weight="700" fill="#17283b">CML Topology Snapshot</text>
 <text x="32" y="76" font-family="Arial,Segoe UI,sans-serif" font-size="14" fill="#6c7f91">24 devices  ·  48 links  ·  3 routers  ·  12 switches</text>
-<text x="1890" y="48" text-anchor="end" font-family="Arial,Segoe UI,sans-serif" font-size="13" fill="#64748b">Captured: Dec 18, 2026 07:20 PM PST</text>
+<text x="1890" y="48" text-anchor="end" font-family="Arial,Segoe UI,sans-serif" font-size="13" fill="#64748b">Captured: Dec 19, 2026 12:20 PM PST</text>
 <line x1="498.2" y1="609.8" x2="293.0" y2="845.9" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="498.2" y1="609.8" x2="498.2" y2="845.9" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="771.9" y1="609.8" x2="771.9" y2="845.9" stroke="#7d8997" stroke-width="2.8"/>
@@ -51,9 +51,9 @@
 <line x1="1353.3" y1="407.4" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="1592.8" y1="407.4" x2="1558.6" y2="205.0" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="1592.8" y1="407.4" x2="1558.6" y2="205.0" stroke="#7d8997" stroke-width="2.8"/>
-<line x1="1695.4" y1="576.0" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="1798.0" y1="508.6" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
-<line x1="1798.0" y1="508.6" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
+<line x1="1798.0" y1="407.4" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
+<line x1="1798.0" y1="407.4" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
 <g transform="translate(498.2,609.8) scale(1.13)">
 <rect x="-33" y="-20" width="66" height="40" rx="5" fill="#eff5fa" stroke="#47769c" stroke-width="2"/>
 <rect x="-23" y="-5" width="10" height="8" rx="1" fill="none" stroke="#366b97" stroke-width="1.4"/>
@@ -214,7 +214,7 @@
 <text x="0" y="48" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#17283b">SW10</text>
 <text x="0" y="65" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="11" fill="#65768a">Switch</text>
 </g>
-<g transform="translate(1695.4,576.0) scale(1.13)">
+<g transform="translate(1798.0,508.6) scale(1.13)">
 <rect x="-22" y="-21" width="44" height="33" rx="3" fill="#f3f7fa" stroke="#47769c" stroke-width="1.8"/>
 <rect x="-16" y="-15" width="32" height="21" rx="1" fill="#dceaf3"/>
 <path d="M0 12 V20 M-12 20 H12" stroke="#47769c" stroke-width="1.8"/>
@@ -239,7 +239,7 @@
 <text x="0" y="48" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#17283b">SW12</text>
 <text x="0" y="65" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="11" fill="#65768a">Switch</text>
 </g>
-<g transform="translate(1798.0,508.6) scale(1.13)">
+<g transform="translate(1798.0,407.4) scale(1.13)">
 <rect x="-21" y="-27" width="42" height="54" rx="3" fill="#f3f7fa" stroke="#47769c" stroke-width="1.8"/>
 <path d="M-12 -12 H12 M-12 0 H12 M-12 12 H12" stroke="#7290aa" stroke-width="1.5"/>
 <circle cx="12" cy="-18" r="2" fill="#5b9b91"/>
@@ -260,8 +260,6 @@
 <line x1="771.9" y1="772.7" x2="813.9" y2="772.7" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="771.9" y1="718.4" x2="813.9" y2="718.4" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="1284.9" y1="954.5" x2="1326.9" y2="954.5" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
-<line x1="1750.8" y1="485.3" x2="1769.4" y2="447.6" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
-<line x1="1656.4" y1="438.8" x2="1675.0" y2="401.1" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="740.4" y1="334.9" x2="799.4" y2="287.0" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="655.6" y1="230.3" x2="714.6" y2="182.4" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="603.6" y1="243.8" x2="558.6" y2="207.3" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
@@ -271,11 +269,12 @@
 <line x1="1571.9" y1="283.9" x2="1646.8" y2="271.3" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="1433.4" y1="205.0" x2="1433.4" y2="147.0" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="1478.5" y1="205.0" x2="1478.5" y2="147.0" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
+<line x1="1750.8" y1="407.4" x2="1750.8" y2="331.4" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
+<line x1="1656.4" y1="407.4" x2="1656.4" y2="331.4" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="1353.3" y1="251.5" x2="1277.3" y2="251.5" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="1353.3" y1="251.5" x2="1429.3" y2="251.5" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="161.3" y1="923.8" x2="139.9" y2="887.7" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <line x1="240.0" y1="877.3" x2="210.5" y2="827.3" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
-<line x1="1640.0" y1="485.0" x2="1675.9" y2="463.1" stroke="#b7c5d3" stroke-width="0.8" stroke-dasharray="2 3"/>
 <rect x="864.2" y="669.6" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="883.2" y="682.2" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/2</text>
 <rect x="1141.2" y="797.1" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
@@ -412,14 +411,10 @@
 <text x="787.9" y="540.2" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E2/0</text>
 <rect x="768.9" y="473.3" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="787.9" y="485.9" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0/1</text>
-<rect x="1753.9" y="438.6" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="1769.4" y="451.2" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0</text>
-<rect x="1660.9" y="423.5" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="1679.9" y="436.1" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/1</text>
 <rect x="1706.5" y="493.3" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="1722.0" y="505.9" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1</text>
-<rect x="1656.0" y="392.1" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="1675.0" y="404.7" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/2</text>
+<text x="1722.0" y="505.9" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0</text>
+<rect x="1660.9" y="423.5" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="1679.9" y="436.1" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/0</text>
 <rect x="722.9" y="302.3" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="741.9" y="314.9" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/0</text>
 <rect x="704.2" y="255.9" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
@@ -452,6 +447,14 @@
 <text x="1433.4" y="150.6" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">G5</text>
 <rect x="1459.5" y="138.0" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="1478.5" y="150.6" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0/1</text>
+<rect x="1702.5" y="382.4" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="1718.0" y="395.0" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0</text>
+<rect x="1653.8" y="382.4" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="1672.8" y="395.0" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/1</text>
+<rect x="1735.3" y="322.4" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="1750.8" y="335.0" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1</text>
+<rect x="1637.4" y="322.4" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="1656.4" y="335.0" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/2</text>
 <rect x="1261.8" y="242.5" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="1277.3" y="255.1" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">G2</text>
 <rect x="1306.3" y="335.6" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
@@ -464,8 +467,4 @@
 <text x="139.9" y="891.3" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0</text>
 <rect x="191.5" y="818.3" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="210.5" y="830.9" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/1</text>
-<rect x="1661.7" y="506.4" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="1677.2" y="519.0" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0</text>
-<rect x="1656.9" y="454.1" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="1675.9" y="466.7" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/0</text>
 </svg>
