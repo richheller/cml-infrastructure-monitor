@@ -5,7 +5,7 @@
 <rect x="15" y="113" width="1890" height="1094" rx="12" fill="url(#grid)"/>
 <text x="32" y="47" font-family="Arial,Segoe UI,sans-serif" font-size="29" font-weight="700" fill="#17283b">CML Topology Snapshot</text>
 <text x="32" y="76" font-family="Arial,Segoe UI,sans-serif" font-size="14" fill="#6c7f91">24 devices  ·  48 links  ·  3 routers  ·  12 switches</text>
-<text x="1890" y="48" text-anchor="end" font-family="Arial,Segoe UI,sans-serif" font-size="13" fill="#64748b">Captured: Dec 19, 2026 12:20 PM PST</text>
+<text x="1890" y="48" text-anchor="end" font-family="Arial,Segoe UI,sans-serif" font-size="13" fill="#64748b">Captured: Dec 19, 2026 12:50 PM PST</text>
 <line x1="498.2" y1="609.8" x2="293.0" y2="845.9" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="498.2" y1="609.8" x2="498.2" y2="845.9" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="771.9" y1="609.8" x2="771.9" y2="845.9" stroke="#7d8997" stroke-width="2.8"/>
@@ -51,7 +51,7 @@
 <line x1="1353.3" y1="407.4" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="1592.8" y1="407.4" x2="1558.6" y2="205.0" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="1592.8" y1="407.4" x2="1558.6" y2="205.0" stroke="#7d8997" stroke-width="2.8"/>
-<line x1="1798.0" y1="508.6" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
+<line x1="1798.0" y1="474.8" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="1798.0" y1="407.4" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
 <line x1="1798.0" y1="407.4" x2="1592.8" y2="407.4" stroke="#7d8997" stroke-width="2.8"/>
 <g transform="translate(498.2,609.8) scale(1.13)">
@@ -214,7 +214,7 @@
 <text x="0" y="48" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#17283b">SW10</text>
 <text x="0" y="65" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="11" fill="#65768a">Switch</text>
 </g>
-<g transform="translate(1798.0,508.6) scale(1.13)">
+<g transform="translate(1798.0,474.8) scale(1.13)">
 <rect x="-22" y="-21" width="44" height="33" rx="3" fill="#f3f7fa" stroke="#47769c" stroke-width="1.8"/>
 <rect x="-16" y="-15" width="32" height="21" rx="1" fill="#dceaf3"/>
 <path d="M0 12 V20 M-12 20 H12" stroke="#47769c" stroke-width="1.8"/>
@@ -411,10 +411,6 @@
 <text x="787.9" y="540.2" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E2/0</text>
 <rect x="768.9" y="473.3" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="787.9" y="485.9" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0/1</text>
-<rect x="1706.5" y="493.3" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="1722.0" y="505.9" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0</text>
-<rect x="1660.9" y="423.5" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
-<text x="1679.9" y="436.1" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/0</text>
 <rect x="722.9" y="302.3" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="741.9" y="314.9" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/0</text>
 <rect x="704.2" y="255.9" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
@@ -431,6 +427,10 @@
 <text x="549.1" y="247.9" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">G2</text>
 <rect x="451.7" y="278.0" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="470.7" y="290.6" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0/3</text>
+<rect x="1697.5" y="454.7" width="31.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="1713.0" y="467.3" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0</text>
+<rect x="1658.8" y="409.5" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
+<text x="1677.8" y="422.1" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E1/0</text>
 <rect x="1578.9" y="333.0" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
 <text x="1597.9" y="345.6" text-anchor="middle" font-family="Arial,Segoe UI,sans-serif" font-size="10" fill="#435466">E0/2</text>
 <rect x="1622.4" y="229.9" width="38.0" height="18" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.8"/>
