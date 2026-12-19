@@ -10,7 +10,7 @@ Probe: `LENOVO1`
 
 _Local checks run every 15 minutes; this is the last published sample, not a live stream._
 
-_Last published update (Pacific): 2026-12-18 07:05 PM PST_
+_Last published update (Pacific): 2026-12-18 07:20 PM PST_
 
 ## Infrastructure Health
 
@@ -26,7 +26,7 @@ _Last published update (Pacific): 2026-12-18 07:05 PM PST_
 - Running labs: 1
 - Stopped labs: 180
 - Partial labs: 0
-- Total nodes: 995
+- Total nodes: 996
 
 _Checked locally every 15 minutes. Published only when infrastructure status or aggregate lab statistics change._
 
@@ -42,11 +42,11 @@ _Last five distinct topology snapshots; these are not necessarily three differen
 
 | Captured (Pacific) | Devices | Links | Routers | Switches |
 |---|---:|---:|---:|---:|
+| 2026-12-18 07:20 PM PST | 24 | 48 | 3 | 12 |
 | 2026-12-18 07:05 PM PST | 23 | 47 | 3 | 12 |
 | 2026-12-18 04:51 PM PST | 22 | 41 | 4 | 10 |
 | 2026-12-07 10:21 PM PST | 19 | 35 | 3 | 9 |
 | 2026-12-07 10:06 PM PST | 19 | 31 | 3 | 9 |
-| 2026-12-07 09:06 PM PST | 19 | 29 | 3 | 9 |
 
 ## Physical Home Lab
 
